@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Школа №1 имени С. Ф. Романова</title>
+<style>
+:root{--blue:#0d4cd3;--deep:#123b8b;--ink:#172b4d;--muted:#66758b;--bg:#f3f6fb;--line:#e1e8f2;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif}
+.top{background:#fff;border-bottom:1px solid var(--line)}.topin{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;gap:14px}
+.logo{width:42px;height:42px;border-radius:12px;background:var(--blue);color:white;display:grid;place-items:center;font-weight:800;font-size:19px}
+.brand strong{display:block;font-size:16px}.brand span{color:var(--muted);font-size:13px}
+.nav{background:var(--blue);color:white}.navin{max-width:1120px;margin:auto;padding:0 22px;display:flex;gap:5px;overflow:auto}
+.nav button{border:0;background:transparent;color:#eaf0ff;padding:16px 18px;font-size:14px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
+.nav button.active,.nav button:hover{color:#fff;border-bottom-color:#fff;background:#ffffff14}
+main{max-width:1120px;margin:30px auto;padding:0 22px}
+.hero{background:linear-gradient(115deg,#1246b8,#2876e8);color:white;border-radius:20px;padding:34px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:250px;height:250px;border:35px solid #ffffff18;border-radius:50%;right:5%;top:-90px}
+.eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#d9e6ff;font-weight:700}
+h1{font-size:clamp(27px,4vw,40px);line-height:1.15;margin:10px 0 12px;max-width:700px}
+.hero p{margin:0;color:#e6eeff;max-width:650px}
+.hero-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.btn{border:0;border-radius:10px;padding:12px 17px;font-weight:700;cursor:pointer}
+.btn.light{background:white;color:var(--blue)}.btn.ghost{background:#ffffff20;color:white;border:1px solid #ffffff55}
+.panel{display:none;margin-top:24px}.panel.active{display:block}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:28px 0 16px}
+h2{font-size:25px;margin:0}.sub{color:var(--muted);font-size:14px;margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 5px 18px #18345b08}
+.card .symbol{width:40px;height:40px;background:#eaf1ff;color:var(--blue);border-radius:12px;display:grid;place-items:center;font-size:20px;margin-bottom:12px}
+.card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
+.notice{background:#fff8e6;border:1px solid #f1dfad;color:#70541a;padding:14px 16px;border-radius:12px;font-size:13px;margin:16px 0}
+.schedulebar{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+select{background:white;border:1px solid #ccd7e7;border-radius:10px;padding:12px 14px;color:var(--ink);font-size:15px;min-width:180px}
+.days{display:flex;gap:8px;overflow:auto;padding-bottom:8px}
+.days button{border:1px solid #d5deeb;background:white;color:#43536b;padding:10px 16px;border-radius:10px;cursor:pointer;white-space:nowrap}
+.days button.active{background:var(--blue);color:white;border-color:var(--blue)}
+.tablewrap{overflow:auto;background:white;border:1px solid var(--line);border-radius:15px;margin-top:14px}
+table{width:100%;border-collapse:collapse;min-width:850px}.week-table th,.week-table td{vertical-align:middle}.week-table td:first-child{width:48px}.week-table .time-cell{white-space:nowrap;color:var(--ink);font-weight:600;width:120px}.week-table td{font-size:14px}.week-table .room{font-size:12px;color:var(--muted);margin-top:4px}th,td{text-align:left;padding:15px 17px;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:#f8faff}
+td:first-child{color:var(--blue);font-weight:700;width:100px}tr:last-child td{border-bottom:0}
+.info-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}.info-box{background:white;border:1px solid var(--line);border-radius:16px;padding:22px}
+.info-box h3{margin-top:0}.info-box p{color:var(--muted);margin-bottom:0}
+footer{margin-top:42px;background:#102f70;color:#dce7ff;padding:28px 22px}.footin{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13px}
+.small{font-size:12px;color:#aebfe0}
+@media(max-width:760px){.cards{grid-template-columns:1fr}.info-grid{grid-template-columns:1fr}.hero{padding:26px 22px}.sectionhead{align-items:start;flex-direction:column}.topin{padding:12px 16px}main{padding:0 16px;margin-top:20px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="topin"><div class="logo">Ш1</div><div class="brand"><strong>Школа № 1 имени Семёна Фёдоровича Романова</strong><span>Муниципальное общеобразовательное учреждение · город Жуков</span></div></div></header>
+<nav class="nav"><div class="navin">
+<button class="active" data-tab="home">Главная</button><button data-tab="schedule">Расписание</button><button data-tab="news">Новости</button><button data-tab="about">Сведения о школе</button><button data-tab="contacts">Контакты</button>
+</div></nav>
+<main>
+<section class="hero">
+<div class="eyebrow">Образование · город Жуков</div>
+<h1>Добро пожаловать на сайт школы № 1</h1>
+<p>Школа имени Семёна Фёдоровича Романова. Пространство знаний, развития и новых возможностей.</p>
+<div class="hero-actions"><button class="btn light" onclick="showTab('schedule')">Посмотреть расписание</button><button class="btn ghost" onclick="showTab('about')">О школе</button></div>
+</section>
+<section id="home" class="panel active">
+<div class="sectionhead"><div><h2>Школа в центре событий</h2><div class="sub">Основная информация для учеников, родителей и педагогов</div></div></div>
+<div class="cards">
+<div class="card"><div class="symbol">▦</div><h3>Расписание уроков</h3><p>Учебная неделя, предметы и кабинеты в одном разделе.</p></div>
+<div class="card"><div class="symbol">✦</div><h3>Школьная жизнь</h3><p>Новости, мероприятия и важные объявления.</p></div>
+<div class="card"><div class="symbol">⌂</div><h3>Информация о школе</h3><p>Сведения об образовательной организации и контакты.</p></div>
+</div>
+<div class="notice">На сайте размещено расписание 7Б класса. Остальные разделы можно дополнить официальной информацией школы.</div>
+</section>
+<section id="schedule" class="panel">
+<div class="sectionhead"><div><h2>Расписание уроков</h2><div class="sub">7Б класс · учебная неделя</div></div></div>
+<div class="schedulebar"><span style="display:inline-block;background:#eaf1ff;color:#0d4cd3;padding:10px 15px;border-radius:10px;font-weight:700">7Б класс</span></div>
+<div class="tablewrap"><table class="week-table"><thead><tr><th>№</th><th>Время</th><th>Понедельник</th><th>Вторник</th><th>Среда</th><th>Четверг</th><th>Пятница</th></tr></thead><tbody id="weekRows"></tbody></table></div>
+<div class="notice">Кабинеты добавлены только для 7Б класса по предоставленным данным. Для предметов, по которым кабинет ещё не уточнён, поле оставлено пустым.</div>
+</section>
+<section id="news" class="panel">
+<div class="sectionhead"><div><h2>Новости школы</h2><div class="sub">Последние события и объявления</div></div></div>
+<div class="cards"><div class="card"><div class="symbol">📅</div><h3>Школьные мероприятия</h3><p>Здесь будут публиковаться анонсы олимпиад, конкурсов и праздников.</p></div><div class="card"><div class="symbol">📣</div><h3>Объявления</h3><p>Важная информация для учеников и родителей.</p></div><div class="card"><div class="symbol">🏆</div><h3>Наши достижения</h3><p>Результаты соревнований, проектов и творческих выступлений.</p></div></div>
+</section>
+<section id="about" class="panel">
+<div class="sectionhead"><div><h2>Сведения о школе</h2><div class="sub">Школа № 1 имени Семёна Фёдоровича Романова</div></div></div>
+<div class="info-grid"><div class="info-box"><h3>Об образовательной организации</h3><p>На этой странице размещаются официальные сведения об истории школы, образовательных программах, педагогическом коллективе и условиях обучения.</p></div><div class="info-box"><h3>Наши принципы</h3><p>Качественное образование, уважение, безопасность, развитие способностей каждого ученика.</p></div></div>
+</section>
+<section id="contacts" class="panel">
+<div class="sectionhead"><div><h2>Контакты</h2><div class="sub">Как связаться со школой</div></div></div>
+<div class="info-grid"><div class="info-box"><h3>Адрес</h3><p>Город Жуков<br>Точный адрес необходимо добавить.</p></div><div class="info-box"><h3>Телефон и электронная почта</h3><p>Добавьте официальный номер телефона и адрес электронной почты школы.</p></div></div>
+</section>
+</main>
+<footer><div class="footin"><div><strong>Школа № 1 имени С. Ф. Романова</strong><br>Город Жуков</div><div class="small">Учебный сайт · Демонстрационный макет<br>© 2026</div></div></footer>
+<script>
+const week = [
+  ['9:00–9:45',
+    ['Разговоры о важном', '—'], ['Труд 1 гр.', '117'], ['Алгебра', ''], ['Труд 2 гр.', '117'], ['Литература', '305']],
+  ['9:55–10:40',
+    ['Русский язык', '305'], ['Английский', ''], ['География', ''], ['Физика', ''], ['Алгебра', '']],
+  ['10:50–11:35',
+    ['Литература', '305'], ['Геометрия', ''], ['Физическая культура', ''], ['Английский', ''], ['Физическая культура', '']],
+  ['11:45–12:35',
+    ['Физика', ''], ['ИЗО', ''], ['Английский', ''], ['Русский язык', '305'], ['История', '']],
+  ['12:50–13:35',
+    ['Алгебра', ''], ['Русский язык', '305'], ['Русский язык', '305'], ['Геометрия', ''], ['География', '']],
+  ['13:45–14:35',
+    ['История', ''], ['Труд 2 гр.', '117'], ['Музыка', ''], ['История', ''], ['ВиС', '']],
+  ['14:45–15:30',
+    ['Информатика', ''], ['Биология', ''], ['Труд 1 гр.', '117'], ['ОБЗР', ''], ['', '']]
+];
+document.getElementById('weekRows').innerHTML = week.map((row, i) =>
+  `<tr><td>${i + 1}</td><td class="time-cell">${row[0]}</td>${row.slice(1).map(([subject, room]) =>
+    `<td>${subject ? `<strong>${subject}</strong>${room ? `<div class="room">Каб. ${room}</div>` : (subject === 'Разговоры о важном' ? '<div class="room">—</div>' : '')}` : '—'}</td>`
+  ).join('')}</tr>`
+).join('');
+</script>
+</body></html>
